@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age & Gender Predictor</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .card{
+            background: white;
+            padding: 30px 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            text-align: center;
+            width: 400px;
+        }
+
+        h1{
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .result{
+            margin-top: 20px;
+            padding: 15px;
+            background: #eef2ff;
+            border-radius: 10px;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        .highlight{
+            font-weight: bold;
+            color: #2563eb;
+        }
+
+        a{
+            display: inline-block;
+            margin-top: 20px;
+            text-decoration: none;
+            color: #fff;
+            background: #2563eb;
+            padding: 10px 15px;
+            border-radius: 8px;
+        }
+
+        footer{
+            margin-top: 20px;
+            font-size: 12px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+
+    <h1>🔮 Age & Gender Predictor</h1>
+
+    <div class="result">
+        Hello <span class="highlight">{{ name }}</span> 👋<br><br>
+
+        Predicted Age: <span class="highlight">{{ age }}</span><br>
+        Predicted Gender: <span class="highlight">{{ gender }}</span>
+    </div>
+
+    <a href="/">Try Another Name</a>
+
+    <footer>
+        &copy; {{ year }} Built by Nadhish
+    </footer>
+
+</div>
+
+</body>
+</html>
